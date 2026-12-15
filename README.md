@@ -1,4 +1,4 @@
-# DataCo Global Sales and Delivery Performance AnalysisAnalysis period: 1 January 2015 – 31 January 2018
+# DataCo Global Sales and Delivery Performance Analysis period: 1 January 2015 – 31 January 2018
 ![Header_Image](0.png)
 
 
